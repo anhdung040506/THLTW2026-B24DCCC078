@@ -42,20 +42,31 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+	{
+		path: '/bai1',
+		name: 'Bai1',
+		icon: 'ShoppingOutlined',
+		component: './Bai1',
+	},
+	{
+		path: '/bai2',
+		name: 'Bai2',
+		icon: 'ShoppingCartOutlined',
+		component: './Bai2',
+	},
+	{
+		path: '/guess-number',
+		name: 'Thực hành bài 1',
+		icon: 'NumberOutlined', // Thay icon nếu cần
+		component: '@/pages/TH01/index'
+	},
+	{
+		path: '/study-tracker',
+		name: 'Thực hành bài 2',
+		icon: 'BookOutlined',
+		component: '@/pages/TH02/index'
+	},
 
-	// DANH MUC HE THONG
-	// {
-	// 	name: 'DanhMuc',
-	// 	path: '/danh-muc',
-	// 	icon: 'copy',
-	// 	routes: [
-	// 		{
-	// 			name: 'ChucVu',
-	// 			path: 'chuc-vu',
-	// 			component: './DanhMuc/ChucVu',
-	// 		},
-	// 	],
-	// },
 
 	{
 		path: '/notification',
