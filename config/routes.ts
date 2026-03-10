@@ -16,8 +16,7 @@
 		],
 	},
 
-	///////////////////////////////////
-	// DEFAULT MENU
+	
 	{
 		path: '/dashboard',
 		name: 'Dashboard',
@@ -57,15 +56,10 @@
 	{
 		path: '/guess-number',
 		name: 'Thực hành bài 1',
-		icon: 'NumberOutlined', // Thay icon nếu cần
+		icon: 'NumberOutlined', 
 		component: '@/pages/TH01/index'
 	},
-	{
-		path: '/study-tracker',
-		name: 'Thực hành bài 2',
-		icon: 'BookOutlined',
-		component: '@/pages/TH02/index'
-	},
+	
 
 
 	{
@@ -103,6 +97,16 @@
 		component: './exception/DangCapNhat',
 		layout: false,
 	},
+	{
+		path: '/bai1-th02',
+		name: 'Bài 1 TH02',
+		component: './TH02/Bai1',
+	  },
+	{
+		path: '/bai2-th02',
+		name: 'Bài 2 TH02',
+		component: './TH02/Bai2',
+	  },
 	{
 		component: './exception/404',
 	},
