@@ -107,6 +107,34 @@
 		name: 'Bài 2 TH02',
 		component: './TH02/Bai2',
 	  },
+	
+	  {
+		path: '/th03',
+		name: 'TH03',
+		component: './TH03/index', 
+		routes: [
+		  {
+			path: '/th03/nhan-vien',
+			name: 'Nhân viên',
+			component: './TH03/NhanVien/index',
+		  },
+		  {
+			path: '/th03/dich-vu',
+			name: 'Dịch vụ',
+			component: './TH03/DichVu/index',
+		  },
+		  {
+			path: '/th03/lich-hen',
+			name: 'Lịch hẹn',
+			component: './TH03/LichHen/index',
+		  },
+		  {
+			path: '/th03/danh-gia',
+			name: 'Đánh giá',
+			component: './TH03/DanhGia/index',
+		  },
+		],
+	  },
 	{
 		component: './exception/404',
 	},
