@@ -135,6 +135,11 @@
 		  },
 		],
 	  },
+	  {
+		path: '/th04',
+		name: 'TH04',
+		component: './TH04/index',
+	  },
 	{
 		component: './exception/404',
 	},
