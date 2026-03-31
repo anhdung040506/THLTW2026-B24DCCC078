@@ -140,6 +140,11 @@
 		name: 'TH04',
 		component: './TH04/index',
 	  },
+	  {
+		path: '/th05',
+		name: 'TH05',
+		component: './TH05/index'
+	  },
 	{
 		component: './exception/404',
 	},
