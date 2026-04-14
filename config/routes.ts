@@ -150,6 +150,16 @@
 		name: 'TH06',
 		component: './TH06/index',
 	  },
+		{
+		  path: "/",
+		  redirect: "/ktgk",
+		},
+		{
+		  path: "/ktgk",
+		  name: "Quản lý khóa học",
+		  component: "@/pages/KTGK",
+		},
+	  
 	{
 		component: './exception/404',
 	},
