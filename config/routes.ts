@@ -159,7 +159,11 @@
 		  name: "Quản lý khóa học",
 		  component: "@/pages/KTGK",
 		},
-	  
+		{
+			path: '/th07',
+			name: 'TH07',
+			component: './TH07/index',
+		  },
 	{
 		component: './exception/404',
 	},
